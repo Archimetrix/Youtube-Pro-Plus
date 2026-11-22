@@ -18,10 +18,7 @@
     "unlimitedStorage"
   ],
   "host_permissions": [
-    "*://formbold.com/*",
-    "*://ssvid.net/*",
     "*://vidssave.com/*",
-    "*://www.ssvid.net/*",
     "*://www.vidssave.com/*",
     "*://www.youtube.com/*",
     "*://youtube.com/*",
@@ -32,8 +29,6 @@
     "https://codeload.github.com/*",
     "https://objects.githubusercontent.com/*",
     "https://release-assets.githubusercontent.com/*",
-    "https://catbox.moe/*",
-    "https://files.catbox.moe/*",
     "https://raw.githubusercontent.com/*",
     "https://returnyoutubedislikeapi.com/*",
     "https://sponsor.ajay.app/*"

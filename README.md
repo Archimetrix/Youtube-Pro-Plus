@@ -120,6 +120,60 @@ No need to remove and re-add the extension; your settings are kept.
 ---
 
 
+## Privacy Policy
+
+**Extension:** Youtube Pro Plus  |  **Developer:** Archimetrix  |  **Last updated:** 22 November 2026
+
+Youtube Pro Plus ("the extension") is built to work on your device. **The developer does not run any analytics, tracking, advertising or user-profiling, and does not sell, rent or share your data.** This policy explains exactly what is stored and what is sent, and to whom.
+
+### 1. Data stored only on your device
+Kept in the browser's local extension storage and never sent to the developer:
+* Your feature settings (theme, speed, sound boost level, default quality, auto-resume, and so on).
+* Watch history and resume timestamps, and cached screenshot data.
+
+You can clear this at any time by using the extension's restore/clear options or by removing the extension. Uninstalling deletes all of it.
+
+### 2. Data sent to third-party services (only when the related feature is used)
+
+| Feature | Service | What is sent |
+|---|---|---|
+| Sponsor skipping (SponsorBlock) | sponsor.ajay.app | The ID of the YouTube video being watched, to fetch skip segments. |
+| Dislike count | returnyoutubedislikeapi.com | The ID of the YouTube video being watched, to fetch vote counts. |
+| Video download shortcut | vidssave.com | The link of the YouTube video you choose to download. These sites are independent and have their own policies. |
+| Watch Party | Developer's sync server on onrender.com (WebSocket) | A display name you type, the room code, playback events (play, pause, seek), the shared video link, and chat messages you send in the room. Room data is used only to run the room and is not used for any other purpose. |
+| Update checks and announcements | github.com, api.github.com, raw.githubusercontent.com | Standard web requests (such as your IP address, which GitHub sees on any request). No personal data is added by the extension. |
+| GitHub sign-in (optional "star" verification) | github.com | You sign in on github.com using GitHub's device code flow. The extension never sees your GitHub password. It receives a temporary access token only to check whether you starred the project repository. The token is deleted once verification succeeds. |
+
+These services receive your IP address as part of any normal internet request. Their handling of data is governed by their own privacy policies.
+
+### 3. What the extension does NOT collect
+No name, email, address or age. No health, financial or payment data. No location or GPS data. No keystroke, mouse or click logging. No browsing history outside the YouTube features described above. No page content is collected or transmitted, apart from the video link or ID described in section 2.
+
+### 4. Permissions and why they are used
+* **activeTab, tabs, scripting:** apply features to the YouTube tab you are using and open the extension's own pages.
+* **storage, unlimitedStorage:** save settings and local watch history.
+* **clipboardWrite:** copy a video link or Watch Party room code when you click copy.
+* **alarms, notifications:** keep tab titles in sync, show update notices and developer announcements about the extension.
+* **declarativeNetRequestWithHostAccess:** adjust headers on YouTube watch frames and video streams so Watch Party and picture-in-picture can load the video.
+* **Host access:** limited to YouTube and the services listed in section 2.
+
+### 5. Remote code
+The extension does not load or execute remote code. All executed scripts are bundled in the extension package.
+
+### 6. Children
+The extension is not directed to children under 13 and does not knowingly collect their data.
+
+### 7. Data retention and your choices
+The developer keeps no personal user data. Watch Party rooms are temporary. Every third-party feature is optional and can be turned off in the extension popup, which stops the related requests. You may remove the extension at any time.
+
+### 8. Changes to this policy
+Updates will be published on this page with a new "Last updated" date. Continued use after a change means you accept the updated policy.
+
+### 9. Contact
+Questions or data requests: open an issue at https://github.com/Archimetrix/Youtube-Pro-Plus/issues
+
+---
+
 ## ⚠️ Disclaimer
 
 This extension modifies YouTube's native DOM and playback variables. If YouTube updates their interface, some features (like the Shorts Scroller or Speed Booster) may temporarily stop working until the selectors are updated in the code.
